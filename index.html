@@ -1,0 +1,111 @@
+ <!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Services CRUD Frontend</title>
+
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f5f5f7;
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      color: #5A001F; 
+      margin-bottom: 25px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+      width: 480px;
+      text-align: center;
+      border: 2px solid #cccccc; 
+    }
+    
+
+    .btn-box {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      color: white;
+      font-weight: 600;
+      transition: 0.25s;
+      letter-spacing: 0.6px;
+    }
+
+    .get-all {
+      background: #7b2cbf;       
+    }
+    .get-one {
+      background: #5A001F;       
+    }
+    .create {
+      background: #5d3a1a;       
+    }
+    .update {
+      background: #444444;       
+    }
+    .delete-btn {
+      background: #000000;        
+    }
+
+    button:hover {
+      transform: scale(1.04);
+      opacity: 0.92;
+    }
+
+    pre {
+      background: #1e1e1e;
+      color: #d6ffd5;
+      padding: 15px;
+      width: 100%;
+      border-radius: 12px;
+      overflow-x: auto;
+      text-align: left;
+      font-size: 14px;
+      border: 1px solid #444;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Services CRUD Panel</h1>
+
+  <div class="container">
+
+    <div class="btn-box">
+      <button class="get-all" onclick="getServices()">GET All Services</button>
+      <button class="get-one" onclick="getServiceById()">GET Service by ID</button>
+      <button class="create" onclick="createService()">Create Service (POST)</button>
+      <button class="update" onclick="updateService()">Update Service (PUT)</button>
+      <button class="delete-btn" onclick="deleteService()">Delete Service (DELETE)</button>
+    </div>
+
+    <pre id="output">Результат запитів буде тут...</pre>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
